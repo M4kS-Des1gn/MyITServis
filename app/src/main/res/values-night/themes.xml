@@ -1,0 +1,9 @@
+<resources>
+    <style name="Base.Theme.MyITApplication" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#37664B</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#FAFAFA</item>
+    </style>
+</resources>

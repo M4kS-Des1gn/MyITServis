@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Moj IT servis</string>
+    <string name="choose_device">Izberite napravo</string>
+    <string name="device_prompt">Za katero napravo potrebujete servis?</string>
+    <string name="computer">Računalnik</string>
+    <string name="phone">Telefon</string>
+    <string name="printer">Tiskalnik</string>
+    <string name="computer_desc">Diagnostika, popravilo ali nadgradnja</string>
+    <string name="phone_desc">Pregled in odprava napak</string>
+    <string name="printer_desc">Pomoč pri tiskanju in vzdrževanju</string>
+    <string name="how_title">Kako poteka rezervacija?</string>
+    <string name="how_desc">Izberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
+    <string name="reservation_title">Rezervacija • %1$s</string>
+    <string name="back">Nazaj</string>
+    <string name="contact_info">Kontaktni podatki</string>
+    <string name="contact_prompt">Vnesite podatke za rezervacijo termina.</string>
+    <string name="name">Ime in priimek</string>
+    <string name="name_hint">npr. Ana Novak</string>
+    <string name="email">E-poštni naslov</string>
+    <string name="email_hint">npr. ana@example.si</string>
+    <string name="telephone">Telefon</string>
+    <string name="telephone_hint">npr. 031 555 123</string>
+    <string name="service_type">Vrsta posega</string>
+    <string-array name="service_types">
+        <item>Diagnostika</item><item>Popravilo</item><item>Nadgradnja</item><item>Drugo</item>
+    </string-array>
+    <string name="problem">Opis težave</string>
+    <string name="problem_hint">Opišite težavo z napravo …</string>
+    <string name="appointment">Termin obiska</string>
+    <string name="appointment_prompt">Izberite datum in uro.</string>
+    <string name="date">Datum</string>
+    <string name="time">Ura</string>
+    <string name="select_date">Izberite datum</string>
+    <string name="select_time">Izberite uro</string>
+    <string name="contact_method">Želeni način kontakta</string>
+    <string name="method_email">E-pošta</string>
+    <string name="method_call">Telefonski klic</string>
+    <string name="method_sms">SMS</string>
+    <string name="method_selected">Način kontakta: %1$s</string>
+    <string name="submit">POTRDI REZERVACIJO</string>
+    <string name="note">Opomba</string>
+    <string name="demo_note">Rezervacija je demonstracijska; podatki se ne pošljejo servisu.</string>
+    <string name="required">Izpolnite obvezno polje.</string>
+    <string name="invalid_email">Vnesite veljaven e-poštni naslov.</string>
+    <string name="invalid_phone">Vnesite veljavno telefonsko številko.</string>
+    <string name="missing_date">Izberite datum obiska.</string>
+    <string name="past_date">Datum ne sme biti v preteklosti.</string>
+    <string name="missing_time">Izberite uro obiska.</string>
+    <string name="missing_contact">Izberite način kontakta.</string>
+    <string name="confirmation_title">Potrditev zahtevka</string>
+    <string name="confirmation_summary">%1$s • %2$s\n%3$s\n%4$s ob %5$s\nNačin kontakta: %6$s\nKontakt: %7$s\n\nŽelite potrditi rezervacijo?</string>
+    <string name="confirm">POTRDI</string>
+    <string name="cancel">PREKLIČI</string>
+    <string name="success">Demonstracijska rezervacija je uspešno oddana.</string>
+    <string name="date_format">dd. MM. yyyy</string>
+    <string name="time_format">%1$02d:%2$02d</string>
+    <string name="home_kicker">DIGITALNA POMOČ</string>
+    <string name="home_headline">Tehnika v dobrih rokah.</string>
+    <string name="home_intro">Rezervirajte obisk servisa v nekaj korakih.</string>
+    <string name="open_device">Izberi  →</string>
+    <string name="form_step">01 / PODATKI</string>
+    <string name="form_step_time">02 / TERMIN</string>
+    <string name="form_step_contact">03 / KONTAKT</string>
+</resources>
+
